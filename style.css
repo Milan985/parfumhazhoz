@@ -136,3 +136,6 @@ table.nt{width:100%;border-collapse:collapse;font-size:15px}
 .more{color:var(--gold);font-weight:600;font-size:14px;margin-top:auto}
 .teaser .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
 @media(max-width:820px){.teaser .wrap{grid-template-columns:minmax(0,1fr)}}
+.legal .ph{color:var(--gold2);font-style:italic}
+.legal .toc{font-size:15px;margin-top:10px}
+.legal .toc a,.legal li a,.legal p a{color:var(--ink)}
