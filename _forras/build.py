@@ -26,7 +26,7 @@ foot='''<section class="band contact"><div class="wrap">
   <div class="cta" style="margin:18px 0 0"><a class="btn ghost" href="https://www.facebook.com/profile.php?id=61596935532780" target="_blank" rel="noopener">Üzenet a Facebook-oldalon</a> <a class="btn" href="https://www.facebook.com/groups/1688618619537478" target="_blank" rel="noopener">Csatlakozz az Illatklubhoz</a></div>
   <p class="area">Budapest (Dél-Buda, a 31-es út és az M0 környéke) és egész Pest megye, hétvégén is.</p>
 </div></section>
-<footer>© 2026 ParfumHázhoz · A parfümbolt, ami hozzád jön. · <a href="tel:+36708574425">+36 70 857 4425</a> · <a href="https://www.facebook.com/groups/1688618619537478" target="_blank" rel="noopener">Illatklub (Facebook-csoport)</a></footer>'''
+<footer>© 2026 ParfumHázhoz · A parfümbolt, ami hozzád jön. · <a href="tel:+36708574425">+36 70 857 4425</a> · <a href="https://www.facebook.com/groups/1688618619537478" target="_blank" rel="noopener">Illatklub (Facebook-csoport)</a> · <a href="../jogi.html">Impresszum és adatkezelés</a></footer>'''
 def page(title,desc,body):
     return f'''<!DOCTYPE html>
 <html lang="hu">
@@ -79,8 +79,8 @@ s=s.replace('LATEST_CARD',f'<a class="pcard" href="blog/{latest["slug"]}.html"><
 open(OUT+'/index.html','w',encoding='utf-8').write(s)
 # extras
 import shutil as _sh
-for f in ['favicon.svg','robots.txt','404.html','CNAME','.nojekyll']:
+for f in ['favicon.svg','robots.txt','404.html','CNAME','.nojekyll','jogi.html']:
     _sh.copy('/tmp/build/extra/'+f, OUT+'/'+f)
-urls=['https://parfumhazhoz.com/','https://parfumhazhoz.com/blog/index.html']+[f'https://parfumhazhoz.com/blog/{m["slug"]}.html' for m in posts]
+urls=['https://parfumhazhoz.com/','https://parfumhazhoz.com/jogi.html','https://parfumhazhoz.com/blog/index.html']+[f'https://parfumhazhoz.com/blog/{m["slug"]}.html' for m in posts]
 open(OUT+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 print('posts',len(posts))
