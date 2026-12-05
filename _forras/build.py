@@ -26,7 +26,7 @@ foot='''<section class="band contact"><div class="wrap">
   <div class="cta" style="margin:18px 0 0"><a class="btn ghost" href="https://www.facebook.com/profile.php?id=61596935532780" target="_blank" rel="noopener">Üzenet a Facebook-oldalon</a></div>
   <p class="area">Budapest (Dél-Buda, a 31-es út és az M0 környéke) és egész Pest megye, hétvégén is.</p>
 </div></section>
-<footer>ParfumHázhoz · A parfümbolt, ami hozzád jön.</footer>'''
+<footer>© 2026 ParfumHázhoz · A parfümbolt, ami hozzád jön. · <a href="tel:+36708574425">+36 70 857 4425</a></footer>'''
 def page(title,desc,body):
     return f'''<!DOCTYPE html>
 <html lang="hu">
@@ -39,6 +39,8 @@ def page(title,desc,body):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#2b0f26">
 </head>
 <body>
 {nav}
@@ -75,4 +77,10 @@ latest=posts[0]
 s=open(OUT+'/index.html',encoding='utf-8').read()
 s=s.replace('LATEST_CARD',f'<a class="pcard" href="blog/{latest["slug"]}.html"><span class="pmeta">{latest["date_hu"]} · {latest["tag"]}</span><b>{latest["title"]}</b><span>{latest["lede"]}</span><span class="more">Elolvasom</span></a>')
 open(OUT+'/index.html','w',encoding='utf-8').write(s)
+# extras
+import shutil as _sh
+for f in ['favicon.svg','robots.txt','404.html','CNAME','.nojekyll']:
+    _sh.copy('/tmp/build/extra/'+f, OUT+'/'+f)
+urls=['https://parfumhazhoz.com/','https://parfumhazhoz.com/blog/index.html']+[f'https://parfumhazhoz.com/blog/{m["slug"]}.html' for m in posts]
+open(OUT+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 print('posts',len(posts))

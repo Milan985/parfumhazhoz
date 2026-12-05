@@ -3,7 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ParfumHázhoz</title>
+<title>ParfumHázhoz – A parfümbolt, ami hozzád jön</title>
+<link rel="canonical" href="https://parfumhazhoz.com/">
+<meta name="theme-color" content="#2b0f26">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:title" content="ParfumHázhoz – A parfümbolt, ami hozzád jön">
+<meta property="og:description" content="Előbb megszagolod, aztán döntesz. Robi, a parfümőr személyesen viszi házhoz a parfümöket Budapesten és Pest megyében.">
+<meta property="og:url" content="https://parfumhazhoz.com/">
+<meta property="og:image" content="https://parfumhazhoz.com/img/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
 <meta name="description" content="ParfumHázhoz: a parfümbolt, ami hozzád jön. Robi, a parfümőr személyesen viszi házhoz a parfümöket Budapesten és Pest megyében.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,12 +40,13 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--rose);outline-offset:
 .wrap{max-width:1120px;margin:0 auto}
 .alt{background:var(--bg2)}
 nav{position:sticky;top:0;z-index:5;background:rgba(34,11,30,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);flex-wrap:wrap}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px)}
 .brand{font:700 22px "Playfair Display",serif;color:var(--gold);text-decoration:none;margin-inline-end:auto}
-nav .links{display:flex;gap:18px;flex-wrap:wrap}
-nav .links a{color:var(--soft);text-decoration:none;font-size:14px;padding:10px 0}
+nav .links{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+nav .links::-webkit-scrollbar{display:none}
+nav .links a{color:var(--soft);text-decoration:none;font-size:13.5px;padding:10px 0;flex:none}
 nav .links a:hover{color:var(--gold)}
-@media(max-width:760px){nav .links{display:none}}
+@media(max-width:1180px){nav .wrap{flex-wrap:wrap;row-gap:0}nav .links{width:100%;order:2}}
 .hero{text-align:center;padding-bottom:0;background:radial-gradient(120% 80% at 50% 0%,#4a1c42 0%,var(--bg) 60%)}
 .mark{width:54px;height:72px;margin:0 auto 18px;display:block}
 .hero h1{font-size:clamp(44px,8vw,88px);background:linear-gradient(180deg,#f3dca3,#c9a35a);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -92,6 +103,7 @@ dd{margin:4px 0 0;color:var(--soft);font-size:15px}
 .contact p{margin-inline:auto}
 .phone{font:700 clamp(30px,5vw,48px)/1.1 "Playfair Display",serif;color:var(--ink);text-decoration:none;display:inline-block;margin:18px 0 6px;white-space:nowrap}
 .area{margin-top:28px;font-size:15px;color:var(--soft)}
+footer a{color:var(--soft)}
 footer{text-align:center;padding:28px 18px 40px;font-size:13px;color:var(--soft);border-top:1px solid var(--line)}
 .rise{animation:rise .9s ease-out both}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
@@ -129,7 +141,7 @@ table.nt{width:100%;border-collapse:collapse;font-size:15px}
 <nav><div class="wrap">
   <a class="brand" href="#top">ParfumHázhoz</a>
   <div class="links">
-    <a href="#robi">Robi</a><a href="#hogyan">Hogyan működik</a><a href="#parfumok">Parfümök</a><a href="#arab">Arab parfümök</a><a href="#illatok">Illatanyagok</a><a href="#mibenmivan">Mi van bennük?</a><a href="#erdekessegek">Érdekességek</a><a href="#kapcsolat">Kapcsolat</a>
+    <a href="#robi">Robi</a><a href="#hogyan">Hogyan működik</a><a href="#parfumok">Parfümök</a><a href="#illatok">Illatanyagok</a><a href="#mibenmivan">Mi van bennük?</a><a href="#erdekessegek">Érdekességek</a><a href="#kapcsolat">Kapcsolat</a>
   </div>
 </div></nav>
 
@@ -196,12 +208,6 @@ table.nt{width:100%;border-collapse:collapse;font-size:15px}
       <p class="lede">Főleg arab parfümök, és mellettük néhány ismert európai márka. Női, férfi és unisex illatok egyaránt.</p>
       <ul class="tags"><li>Lattafa</li><li>Armaf</li><li>Khadlaj</li><li>Maison Alhambra</li><li>Zimaya</li><li>Paris Corner</li><li>Gulf Orchid</li><li>Liu Jo</li><li>Angel Schlesser</li></ul>
       <p class="muted" style="font-size:14px">Néhány márka a mostani kínálatból; a készlet folyamatosan változik.</p>
-      <div class="fam">
-        <div><b>Édes, gurmand</b><span>Vanília, karamell, kávé, datolya. Meleg, ölelős illatok.</span></div>
-        <div><b>Virágos</b><span>Rózsa, jázmin, fehér virágok. Nőies, elegáns.</span></div>
-        <div><b>Friss, gyümölcsös</b><span>Citrus, trópusi gyümölcs, vizes jegyek. Könnyű, nappali.</span></div>
-        <div><b>Fás, fűszeres</b><span>Cédrus, oud, fűszerek. Mély, karakteres.</span></div>
-      </div>
     </div>
   </div>
 </section>
@@ -308,7 +314,7 @@ table.nt{width:100%;border-collapse:collapse;font-size:15px}
   </div>
 </section>
 
-<footer>ParfumHázhoz · A parfümbolt, ami hozzád jön.</footer>
+<footer>© 2026 ParfumHázhoz · A parfümbolt, ami hozzád jön. · <a href="tel:+36708574425">+36 70 857 4425</a></footer>
 <script>
 {
 const P=[
