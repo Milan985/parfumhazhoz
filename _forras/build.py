@@ -16,7 +16,7 @@ s=s.replace('<section class="band contact" id="kapcsolat">',teaser+'<section cla
 open(OUT+'/index.html','w',encoding='utf-8').write(s)
 # blog pages share header/footer
 nav='''<nav><div class="wrap">
-  <a class="brand" href="../index.html">ParfumHázhoz</a>
+  <a class="brand" href="../index.html"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#e2c27d" stroke-width="2.6"><rect x="26" y="8" width="12" height="9" rx="2"/><rect x="14" y="19" width="36" height="38" rx="9"/></g><path d="M32 29l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#e2c27d"/></svg>ParfumHázhoz</a>
   <div class="links"><a href="../index.html#robi">Robi</a><a href="../index.html#mibenmivan">Mi van bennük?</a><a href="index.html">Blog</a><a href="../index.html#kapcsolat">Kapcsolat</a></div>
 </div></nav>'''
 foot='''<section class="band contact"><div class="wrap">
