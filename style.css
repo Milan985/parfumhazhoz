@@ -26,6 +26,7 @@ nav .links::-webkit-scrollbar{display:none}
 nav .links a{color:var(--soft);text-decoration:none;font-size:13.5px;padding:10px 0;flex:none}
 nav .links a:hover{color:var(--gold)}
 @media(max-width:1180px){nav .wrap{flex-wrap:wrap;row-gap:0}nav .links{width:100%;order:2}}
+@media(max-width:560px){nav .links a.opt{display:none}nav .links{justify-content:space-between}}
 .hero{text-align:center;padding-bottom:0;background:radial-gradient(120% 80% at 50% 0%,#4a1c42 0%,var(--bg) 60%)}
 .mark{width:54px;height:72px;margin:0 auto 18px;display:block}
 .hero h1{font-size:clamp(44px,8vw,88px);background:linear-gradient(180deg,#f3dca3,#c9a35a);-webkit-background-clip:text;background-clip:text;color:transparent}
