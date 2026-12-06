@@ -12,7 +12,13 @@
 <meta property="og:description" content="Előbb megszagolod, aztán döntesz. Robi, a parfümőr személyesen viszi házhoz a parfümöket Budapesten és Pest megyében.">
 <meta property="og:url" content="https://parfumhazhoz.com/">
 <meta property="og:image" content="https://parfumhazhoz.com/img/hero.jpg">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="745">
+<meta property="og:image:alt" content="Parfümösdobozok Robi készletéből">
+<meta property="og:site_name" content="ParfumHázhoz">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
 <meta name="description" content="ParfumHázhoz: a parfümbolt, ami hozzád jön. Robi, a parfümőr személyesen viszi házhoz a parfümöket Budapesten és Pest megyében.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,6 +53,7 @@ nav .links::-webkit-scrollbar{display:none}
 nav .links a{color:var(--soft);text-decoration:none;font-size:13.5px;padding:10px 0;flex:none}
 nav .links a:hover{color:var(--gold)}
 @media(max-width:1180px){nav .wrap{flex-wrap:wrap;row-gap:0}nav .links{width:100%;order:2}}
+@media(max-width:560px){nav .links a.opt{display:none}nav .links{justify-content:space-between}}
 .hero{text-align:center;padding-bottom:0;background:radial-gradient(120% 80% at 50% 0%,#4a1c42 0%,var(--bg) 60%)}
 .mark{width:54px;height:72px;margin:0 auto 18px;display:block}
 .hero h1{font-size:clamp(44px,8vw,88px);background:linear-gradient(180deg,#f3dca3,#c9a35a);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -185,13 +192,12 @@ table.nt{width:100%;border-collapse:collapse;font-size:15px}
 details.morefacts{margin-top:16px}
 details.morefacts summary{cursor:pointer;color:var(--gold);font-weight:600;min-height:44px;display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:0 20px;list-style:none}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="brand" href="#top"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#e2c27d" stroke-width="2.6"><rect x="26" y="8" width="12" height="9" rx="2"/><rect x="14" y="19" width="36" height="38" rx="9"/></g><path d="M32 29l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#e2c27d"/></svg>ParfumHázhoz</a>
   <div class="links">
-    <a href="#robi">Robi</a><a href="#hogyan">Hogyan működik</a><a href="#parfumok">Parfümök</a><a href="#illatok">Illatanyagok</a><a href="#mibenmivan">Mi van bennük?</a><a href="#erdekessegek">Érdekességek</a><a href="#kapcsolat">Kapcsolat</a>
+    <a href="#robi">Robi</a><a class="opt" href="#hogyan">Hogyan működik</a><a href="#parfumok">Parfümök</a><a class="opt" href="#illatok">Illatanyagok</a><a class="opt" href="#mibenmivan">Mi van bennük?</a><a class="opt" href="#erdekessegek">Érdekességek</a><a href="#kapcsolat">Kapcsolat</a>
   </div>
 </div></nav>
 
@@ -258,10 +264,10 @@ details.morefacts summary{cursor:pointer;color:var(--gold);font-weight:600;min-h
     <p class="kick">Kínálat</p>
     <h2>A parfümjeink</h2>
     <p class="lede" style="margin-top:18px">Főleg arab parfümök, mellettük néhány ismert európai márka. Női, férfi és unisex illatok.</p>
-    <ul class="tags"><li>Lattafa</li><li>Armaf</li><li>Khadlaj</li><li>Maison Alhambra</li><li>Zimaya</li><li>Paris Corner</li><li>Gulf Orchid</li><li>Liu Jo</li><li>Angel Schlesser</li></ul>
+    <ul class="tags"><li>Lattafa</li><li>Armaf</li><li>Khadlaj</li><li>Maison Alhambra</li><li>Zimaya</li><li>Paris Corner</li><li>Gulf Orchid</li><li>Fragrance World</li><li>Liu Jo</li><li>Angel Schlesser</li></ul>
     <div class="pills4">
       <div><b>Nem webshop</b><span>Mi magunk válogatjuk, amit viszünk.</span></div>
-      <div><b>Hetente változik</b><span>Kérdezd meg, mi van épp nálunk.</span></div>
+      <div><b>Folyamatosan változik</b><span>Kérdezd meg, mi van épp nálunk.</span></div>
       <div><b>Kérésre beszerezzük</b><span>Ha valamit keresel, szólj.</span></div>
       <div><b>Ár privátban</b><span>Telefonon vagy üzenetben mondjuk meg.</span></div>
     </div>
@@ -353,7 +359,7 @@ details.morefacts summary{cursor:pointer;color:var(--gold);font-weight:600;min-h
       <div><b>Hol tartsd?</b><p>A fény és a hő árt neki. Szekrényben tovább megmarad, mint a párás fürdőszobában.</p></div>
       <div><b>Az illat emlékezik</b><p>A szaglás közvetlenül kapcsolódik az érzelmekhez és emlékekhez. Ezért repít vissza egy illat.</p></div>
       <div><b>3 tonna szirom</b><p>Egy kiló rózsaolajhoz kb. 3000 kiló rózsaszirom kell.</p></div>
-      <div><b>A kávészem-mítosz</b><p>Egy 2011-es kísérletben nem működött jobban, mint a friss levegő.</p></div>
+      <div><b>A kávészem-mítosz</b><p>A parfümboltok kávészemes tálkája egy 2011-es kísérletben nem „szellőztette ki” jobban az orrot, mint a sima levegő.</p></div>
       <div><b>Bakhoor</b><p>Arab otthonokban illatos fadarabkákat égetnek ünnepeken és vendégvároskor.</p></div>
     </div>
     <details class="morefacts">
