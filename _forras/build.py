@@ -93,10 +93,10 @@ s=s.replace('LATEST_CARD',f'<a class="pcard" href="blog/{latest["slug"]}.html"><
 open(OUT+'/index.html','w',encoding='utf-8').write(s)
 # extras
 import shutil as _sh
-for f in ['favicon.svg','apple-touch-icon.png','robots.txt','404.html','CNAME','.nojekyll','jogi.html']:
+for f in ['favicon.svg','apple-touch-icon.png','robots.txt','404.html','CNAME','.nojekyll','jogi.html','nyeremenyjatek.html']:
     _sh.copy(F+'/extra/'+f, OUT+'/'+f)
 import datetime
 today=datetime.date.today().isoformat()
-urls=[('https://parfumhazhoz.com/',today),('https://parfumhazhoz.com/jogi.html',today),('https://parfumhazhoz.com/blog/index.html',posts[0]['date'])]+[(f'https://parfumhazhoz.com/blog/{m["slug"]}.html',m['date']) for m in posts]
+urls=[('https://parfumhazhoz.com/',today),('https://parfumhazhoz.com/jogi.html',today),('https://parfumhazhoz.com/nyeremenyjatek.html',today),('https://parfumhazhoz.com/blog/index.html',posts[0]['date'])]+[(f'https://parfumhazhoz.com/blog/{m["slug"]}.html',m['date']) for m in posts]
 open(OUT+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u,d in urls)+'</urlset>\n')
 print('posts',len(posts))
